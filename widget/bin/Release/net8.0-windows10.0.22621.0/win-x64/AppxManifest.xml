@@ -7,7 +7,7 @@
 
     For more information on package manifest files, see http://go.microsoft.com/fwlink/?LinkID=241727
   -->
-  <Identity Name="RolandChien.AIUsageWidget" Publisher="CN=Roland Chien" Version="1.0.2.0" ProcessorArchitecture="x64" />
+  <Identity Name="RolandChien.AIUsageWidget" Publisher="CN=Roland Chien" Version="1.0.3.0" ProcessorArchitecture="x64" />
   <Properties>
     <DisplayName>AI 用量小工具</DisplayName>
     <PublisherDisplayName>Roland Chien</PublisherDisplayName>

@@ -18,6 +18,8 @@ public class UsageResult
     public bool Ok { get; set; }
     public string? Error { get; set; }
     public string? Extra { get; set; }
+    /// <summary>醒目警告列（例如 Agy 的「快取、非即時」提示）；有值時卡片會以警告色顯示。</summary>
+    public string? Note { get; set; }
     public List<Metric> Metrics { get; set; } = new();
 }
 
@@ -201,13 +203,14 @@ public static class UsageClient
         }
 
         string tier = quota.TryGetProperty("subscription_tier", out var t) ? (t.GetString() ?? "unknown") : "unknown";
-        var extra = tier;
+        r.Extra = tier;
+
+        // Agy 沒有乾淨的即時來源（model/quota 在 Google 私有 proto API 後面），
+        // 這裡讀的是 antigravity 帳號管理器的本機快取。誠實標示快取日期、非即時。
+        string cacheDate = "未知時間";
         if (quota.TryGetProperty("last_updated", out var lu) && lu.ValueKind == JsonValueKind.Number)
-        {
-            var dt = DateTimeOffset.FromUnixTimeSeconds(lu.GetInt64()).LocalDateTime;
-            extra += " · 更新於 " + dt.ToString("MM/dd HH:mm");
-        }
-        r.Extra = extra;
+            cacheDate = DateTimeOffset.FromUnixTimeSeconds(lu.GetInt64()).LocalDateTime.ToString("yyyy/MM/dd");
+        r.Note = $"⚠ 快取於 {cacheDate}，非即時用量";
 
         if (quota.TryGetProperty("models", out var models) && models.ValueKind == JsonValueKind.Array)
         {

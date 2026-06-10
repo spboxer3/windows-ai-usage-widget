@@ -64,6 +64,10 @@ public static class CardBuilder
         }
         body.Add(new JsonObject { ["type"] = "ColumnSet", ["columns"] = headCols });
 
+        // 醒目警告列（例如 Agy 快取提示），用警告色，緊貼標題下方
+        if (res.Ok && !string.IsNullOrEmpty(res.Note))
+            body.Add(TextBlock(res.Note!, size: "Small", weight: "Bolder", color: "warning", spacing: "Small"));
+
         if (!res.Ok)
         {
             body.Add(TextBlock("⚠ " + (res.Error ?? "查詢失敗"), color: "attention", spacing: "Medium"));

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AiUsageWidget")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1795e4df12ae8af7fdf775b087f971f4e94d4290")]
 [assembly: System.Reflection.AssemblyProductAttribute("AiUsageWidget")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AiUsageWidget")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

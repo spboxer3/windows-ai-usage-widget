@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\rolandchien\\ai-usage-widget\\widget\\AiUsageWidget.csproj": {}
+    "C:\\Users\\rolandchien\\ai-usage-widget\\windows-ai-usage-widget\\widget\\AiUsageWidget.csproj": {}
   },
   "projects": {
-    "C:\\Users\\rolandchien\\ai-usage-widget\\widget\\AiUsageWidget.csproj": {
+    "C:\\Users\\rolandchien\\ai-usage-widget\\windows-ai-usage-widget\\widget\\AiUsageWidget.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\rolandchien\\ai-usage-widget\\widget\\AiUsageWidget.csproj",
+        "projectUniqueName": "C:\\Users\\rolandchien\\ai-usage-widget\\windows-ai-usage-widget\\widget\\AiUsageWidget.csproj",
         "projectName": "AiUsageWidget",
-        "projectPath": "C:\\Users\\rolandchien\\ai-usage-widget\\widget\\AiUsageWidget.csproj",
+        "projectPath": "C:\\Users\\rolandchien\\ai-usage-widget\\windows-ai-usage-widget\\widget\\AiUsageWidget.csproj",
         "packagesPath": "C:\\Users\\rolandchien\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\rolandchien\\ai-usage-widget\\widget\\obj\\",
+        "outputPath": "C:\\Users\\rolandchien\\ai-usage-widget\\windows-ai-usage-widget\\widget\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\rolandchien\\AppData\\Roaming\\NuGet\\NuGet.Config"

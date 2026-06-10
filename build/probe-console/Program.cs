@@ -1,14 +1,7 @@
 using AiUsageWidget;
 
-foreach (var (id, fn) in new (string, Func<Task<UsageResult>>)[]
-{
-    ("Codex", UsageClient.FetchCodexAsync),
-    ("Claude", UsageClient.FetchClaudeAsync),
-    ("Agy", UsageClient.FetchAgyAsync),
-})
-{
-    var r = await fn();
-    Console.WriteLine($"== {id} == ok={r.Ok} err={r.Error} extra={r.Extra}");
-    foreach (var m in r.Metrics.Take(6))
-        Console.WriteLine($"   {m.Label}: 剩 {m.Remaining:0}%  reset={m.ResetAt}");
-}
+var agy = await UsageClient.FetchAgyAsync();
+Console.WriteLine($"Agy ok={agy.Ok} extra={agy.Extra}");
+Console.WriteLine($"Note = {agy.Note}");
+Console.WriteLine("--- Agy card JSON (medium, 4 metrics) ---");
+Console.WriteLine(CardBuilder.Build("Agy", agy, 4));

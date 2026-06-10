@@ -10,31 +10,31 @@
     <PackageArchitecture>x64</PackageArchitecture>
     <PackageIdentityName>RolandChien.AIUsageWidget</PackageIdentityName>
     <PackageIdentityPublisher>CN=Roland Chien</PackageIdentityPublisher>
-    <IntermediateOutputPath>C:\Users\rolandchien\ai-usage-widget\widget\obj\Release\net8.0-windows10.0.22621.0\win-x64\</IntermediateOutputPath>
+    <IntermediateOutputPath>C:\Users\rolandchien\ai-usage-widget\windows-ai-usage-widget\widget\obj\Release\net8.0-windows10.0.22621.0\win-x64\</IntermediateOutputPath>
     <RemoteDeploymentType>CopyToDevice</RemoteDeploymentType>
     <PackageRegistrationPath></PackageRegistrationPath>
     <RemoveNonLayoutFiles>false</RemoveNonLayoutFiles>
     <DeployOptionalPackages>false</DeployOptionalPackages>
     <WindowsSdkPath></WindowsSdkPath>
-    <LayoutDir>C:\Users\rolandchien\ai-usage-widget\widget\bin\Release\net8.0-windows10.0.22621.0\win-x64\AppX</LayoutDir>
+    <LayoutDir>C:\Users\rolandchien\ai-usage-widget\windows-ai-usage-widget\widget\bin\Release\net8.0-windows10.0.22621.0\win-x64\AppX</LayoutDir>
   </PropertyGroup>
   <ItemGroup>
-    <AppXManifest Include="C:\Users\rolandchien\ai-usage-widget\widget\bin\Release\net8.0-windows10.0.22621.0\win-x64\AppxManifest.xml">
+    <AppXManifest Include="C:\Users\rolandchien\ai-usage-widget\windows-ai-usage-widget\widget\bin\Release\net8.0-windows10.0.22621.0\win-x64\AppxManifest.xml">
       <PackagePath>AppxManifest.xml</PackagePath>
       <ReRegisterAppIfChanged>true</ReRegisterAppIfChanged>
     </AppXManifest>
   </ItemGroup>
   <ItemGroup>
-    <AppxPackagedFile Include="C:\Users\rolandchien\ai-usage-widget\widget\bin\Release\net8.0-windows10.0.22621.0\win-x64\resources.pri">
+    <AppxPackagedFile Include="C:\Users\rolandchien\ai-usage-widget\windows-ai-usage-widget\widget\bin\Release\net8.0-windows10.0.22621.0\win-x64\resources.pri">
       <PackagePath>resources.pri</PackagePath>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\rolandchien\ai-usage-widget\widget\bin\Release\net8.0-windows10.0.22621.0\win-x64\AiUsageWidget.runtimeconfig.json">
+    <AppxPackagedFile Include="C:\Users\rolandchien\ai-usage-widget\windows-ai-usage-widget\widget\bin\Release\net8.0-windows10.0.22621.0\win-x64\AiUsageWidget.runtimeconfig.json">
       <PackagePath>AiUsageWidget.runtimeconfig.json</PackagePath>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\rolandchien\ai-usage-widget\widget\bin\Release\net8.0-windows10.0.22621.0\win-x64\AiUsageWidget.dll">
+    <AppxPackagedFile Include="C:\Users\rolandchien\ai-usage-widget\windows-ai-usage-widget\widget\bin\Release\net8.0-windows10.0.22621.0\win-x64\AiUsageWidget.dll">
       <PackagePath>AiUsageWidget.dll</PackagePath>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\rolandchien\ai-usage-widget\widget\obj\Release\net8.0-windows10.0.22621.0\win-x64\apphost.exe">
+    <AppxPackagedFile Include="C:\Users\rolandchien\ai-usage-widget\windows-ai-usage-widget\widget\obj\Release\net8.0-windows10.0.22621.0\win-x64\apphost.exe">
       <PackagePath>AiUsageWidget.exe</PackagePath>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\rolandchien\.nuget\packages\microsoft.web.webview2\1.0.2651.64\runtimes\win-x64\native\WebView2Loader.dll">
@@ -106,40 +106,40 @@
     <AppxPackagedFile Include="C:\Users\rolandchien\.nuget\packages\microsoft.web.webview2\1.0.2651.64\lib_manual\net6.0-windows10.0.17763.0\Microsoft.Web.WebView2.Core.Projection.dll">
       <PackagePath>Microsoft.Web.WebView2.Core.Projection.dll</PackagePath>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\rolandchien\ai-usage-widget\widget\bin\Release\net8.0-windows10.0.22621.0\win-x64\AiUsageWidget.deps.json">
+    <AppxPackagedFile Include="C:\Users\rolandchien\ai-usage-widget\windows-ai-usage-widget\widget\bin\Release\net8.0-windows10.0.22621.0\win-x64\AiUsageWidget.deps.json">
       <PackagePath>AiUsageWidget.deps.json</PackagePath>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\rolandchien\ai-usage-widget\widget\Images\Square150x150Logo.png">
+    <AppxPackagedFile Include="C:\Users\rolandchien\ai-usage-widget\windows-ai-usage-widget\widget\Images\Square150x150Logo.png">
       <PackagePath>Images\Square150x150Logo.png</PackagePath>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\rolandchien\ai-usage-widget\widget\Images\Square44x44Logo.png">
+    <AppxPackagedFile Include="C:\Users\rolandchien\ai-usage-widget\windows-ai-usage-widget\widget\Images\Square44x44Logo.png">
       <PackagePath>Images\Square44x44Logo.png</PackagePath>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\rolandchien\ai-usage-widget\widget\Images\StoreLogo.png">
+    <AppxPackagedFile Include="C:\Users\rolandchien\ai-usage-widget\windows-ai-usage-widget\widget\Images\StoreLogo.png">
       <PackagePath>Images\StoreLogo.png</PackagePath>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\rolandchien\ai-usage-widget\widget\Images\Wide310x150Logo.png">
+    <AppxPackagedFile Include="C:\Users\rolandchien\ai-usage-widget\windows-ai-usage-widget\widget\Images\Wide310x150Logo.png">
       <PackagePath>Images\Wide310x150Logo.png</PackagePath>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\rolandchien\ai-usage-widget\widget\ProviderAssets\agy_icon.png">
+    <AppxPackagedFile Include="C:\Users\rolandchien\ai-usage-widget\windows-ai-usage-widget\widget\ProviderAssets\agy_icon.png">
       <PackagePath>ProviderAssets\agy_icon.png</PackagePath>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\rolandchien\ai-usage-widget\widget\ProviderAssets\agy_screenshot.png">
+    <AppxPackagedFile Include="C:\Users\rolandchien\ai-usage-widget\windows-ai-usage-widget\widget\ProviderAssets\agy_screenshot.png">
       <PackagePath>ProviderAssets\agy_screenshot.png</PackagePath>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\rolandchien\ai-usage-widget\widget\ProviderAssets\claude_icon.png">
+    <AppxPackagedFile Include="C:\Users\rolandchien\ai-usage-widget\windows-ai-usage-widget\widget\ProviderAssets\claude_icon.png">
       <PackagePath>ProviderAssets\claude_icon.png</PackagePath>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\rolandchien\ai-usage-widget\widget\ProviderAssets\claude_screenshot.png">
+    <AppxPackagedFile Include="C:\Users\rolandchien\ai-usage-widget\windows-ai-usage-widget\widget\ProviderAssets\claude_screenshot.png">
       <PackagePath>ProviderAssets\claude_screenshot.png</PackagePath>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\rolandchien\ai-usage-widget\widget\ProviderAssets\codex_icon.png">
+    <AppxPackagedFile Include="C:\Users\rolandchien\ai-usage-widget\windows-ai-usage-widget\widget\ProviderAssets\codex_icon.png">
       <PackagePath>ProviderAssets\codex_icon.png</PackagePath>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\rolandchien\ai-usage-widget\widget\ProviderAssets\codex_screenshot.png">
+    <AppxPackagedFile Include="C:\Users\rolandchien\ai-usage-widget\windows-ai-usage-widget\widget\ProviderAssets\codex_screenshot.png">
       <PackagePath>ProviderAssets\codex_screenshot.png</PackagePath>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\rolandchien\ai-usage-widget\widget\ProviderAssets\provider_icon.png">
+    <AppxPackagedFile Include="C:\Users\rolandchien\ai-usage-widget\windows-ai-usage-widget\widget\ProviderAssets\provider_icon.png">
       <PackagePath>ProviderAssets\provider_icon.png</PackagePath>
     </AppxPackagedFile>
   </ItemGroup>

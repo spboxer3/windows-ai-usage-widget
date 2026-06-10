@@ -10,7 +10,7 @@
   <Identity
     Name="RolandChien.AIUsageWidget"
     Publisher="CN=Roland Chien"
-    Version="1.0.2.0" />
+    Version="1.0.3.0" />
 
   <Properties>
     <DisplayName>AI 用量小工具</DisplayName>

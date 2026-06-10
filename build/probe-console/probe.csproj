@@ -6,7 +6,8 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
   <ItemGroup>
-    <!-- 連結正式生產程式碼，測真實 fetch 路徑（UsageClient 不依賴 WindowsAppSDK） -->
+    <!-- 連結正式生產程式碼，測真實 fetch + card 產出（皆不依賴 WindowsAppSDK） -->
     <Compile Include="..\..\widget\UsageClient.cs" />
+    <Compile Include="..\..\widget\CardBuilder.cs" />
   </ItemGroup>
 </Project>

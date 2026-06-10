@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "oszRy7cdQg0=",
+  "dgSpecHash": "+arxWtCitRc=",
   "success": true,
-  "projectFilePath": "C:\\Users\\rolandchien\\ai-usage-widget\\widget\\AiUsageWidget.csproj",
+  "projectFilePath": "C:\\Users\\rolandchien\\ai-usage-widget\\windows-ai-usage-widget\\widget\\AiUsageWidget.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\rolandchien\\.nuget\\packages\\microsoft.web.webview2\\1.0.2651.64\\microsoft.web.webview2.1.0.2651.64.nupkg.sha512",
     "C:\\Users\\rolandchien\\.nuget\\packages\\microsoft.windows.sdk.buildtools\\10.0.26100.1742\\microsoft.windows.sdk.buildtools.10.0.26100.1742.nupkg.sha512",
