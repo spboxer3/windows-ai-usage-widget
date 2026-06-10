@@ -1,0 +1,1 @@
+C:\Users\rolandchien\ai-usage-widget\build\widget-pkg\AiUsageWidget_1.0.2.0_x64_Test\AiUsageWidget_1.0.2.0_x64.msix

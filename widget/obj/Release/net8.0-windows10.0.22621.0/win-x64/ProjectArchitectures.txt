@@ -1,0 +1,1 @@
+C:\Users\rolandchien\ai-usage-widget\widget\AiUsageWidget.csproj;x64

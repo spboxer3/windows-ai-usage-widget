@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- 連結正式生產程式碼，測真實 fetch 路徑（UsageClient 不依賴 WindowsAppSDK） -->
+    <Compile Include="..\..\widget\UsageClient.cs" />
+  </ItemGroup>
+</Project>
